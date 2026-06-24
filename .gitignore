@@ -15,3 +15,7 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Executables
+minio.exe
+*.exe
